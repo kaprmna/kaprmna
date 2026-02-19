@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm ddika prmna</h1>
-<h3 align="center">A passionate frontend developer from Indonesia</h3>
+<h1 align="center">Hi 👋, I'm Dika Permana</h1>
+<h3 align="center">Coder Belaka from Indonesia</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kaprmna&label=Profile%20views&color=0e75b6&style=flat" alt="kaprmna" /> </p>
 
 - 🌱 I’m currently learning **C++, Javascript, ReactJS, TypeScript**
 
-- 👨‍💻 All of my projects are available at [https://ddika.fancycdn.fun/](https://ddika.fancycdn.fun/)
+- 👨‍💻 All of my projects are available at [https://fancycdn.fun/](https://fancycdn.fun/)
 
 - 📫 How to reach me **ddikaprmna@gmail.com**
 
